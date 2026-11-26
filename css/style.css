@@ -1,0 +1,29 @@
+:root { --brand: #0d9488; --brand-dark: #0f766e; --accent: #f59e0b; --ink: #0f172a; }
+body { font-family: 'Poppins', sans-serif; color: var(--ink); }
+.navbar-brand { font-weight: 700; letter-spacing: .5px; }
+.navbar-brand span { color: var(--accent); }
+.btn-brand { background: var(--brand); color: #fff; border: 0; }
+.btn-brand:hover { background: var(--brand-dark); color: #fff; }
+.text-brand { color: var(--brand) !important; }
+.hero {
+  min-height: 90vh; display: flex; align-items: center; color: #fff;
+  background: linear-gradient(rgba(15,23,42,.55), rgba(15,23,42,.55)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70') center/cover,
+    linear-gradient(135deg, #0d9488, #0f172a);
+}
+.hero h1 { font-weight: 700; font-size: clamp(2.2rem, 5vw, 4rem); }
+.search-box { background: #fff; border-radius: 1rem; padding: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.page-header { padding: 7rem 0 3rem; background: linear-gradient(135deg, var(--brand), #0f172a); color: #fff; }
+.section-title { font-weight: 700; }
+.section-title::after { content: ''; display: block; width: 60px; height: 4px; background: var(--accent); margin-top: .5rem; border-radius: 2px; }
+.card-dest { border: 0; border-radius: 1rem; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,.08); transition: transform .25s, box-shadow .25s; height: 100%; }
+.card-dest:hover { transform: translateY(-6px); box-shadow: 0 12px 28px rgba(0,0,0,.15); }
+.card-dest img { height: 210px; object-fit: cover; background: linear-gradient(135deg, #99f6e4, #0d9488); }
+.price { color: var(--brand); font-weight: 700; font-size: 1.15rem; }
+.badge-tag { background: #ccfbf1; color: var(--brand-dark); font-weight: 500; }
+.feature-icon { width: 64px; height: 64px; border-radius: 50%; background: #ccfbf1; color: var(--brand); display: inline-flex; align-items: center; justify-content: center; font-size: 1.6rem; }
+.cta { background: linear-gradient(135deg, var(--brand), var(--brand-dark)); color: #fff; border-radius: 1.5rem; }
+footer { background: var(--ink); color: #cbd5e1; }
+footer a { color: #cbd5e1; text-decoration: none; }
+footer a:hover { color: var(--accent); }
+.filter-btn.active { background: var(--brand); color: #fff; border-color: var(--brand); }

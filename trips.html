@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trips | Wanderly</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-compass"></i> Wander<span>ly</span></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link active" href="trips.html">Trips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-brand btn-sm px-3" href="trips.html">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <h1 class="fw-bold">Trip Packages</h1>
+    <p class="lead mb-0">All-inclusive trips with flights, stays and activities.</p>
+  </div>
+</header>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Bali trip">
+          <div class="card-body"><h5>Bali Beach Getaway</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 6 days / 5 nights</p>
+            <ul class="small text-muted ps-3"><li>Beach resort stay</li><li>Ubud and Uluwatu tours</li><li>Airport transfers</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹45,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Bali Beach Getaway" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Golden Triangle">
+          <div class="card-body"><h5>Golden Triangle Tour</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 5 days / 4 nights</p>
+            <ul class="small text-muted ps-3"><li>Delhi, Agra, Jaipur</li><li>Guided monument visits</li><li>Hotel and breakfast</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹22,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Golden Triangle Tour" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Swiss trip">
+          <div class="card-body"><h5>Swiss Alps Adventure</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 8 days / 7 nights</p>
+            <ul class="small text-muted ps-3"><li>Scenic train rides</li><li>Jungfraujoch excursion</li><li>Boutique hotels</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹1,20,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Swiss Alps Adventure" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Goa trip">
+          <div class="card-body"><h5>Goa Weekend Getaway</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 3 days / 2 nights</p>
+            <ul class="small text-muted ps-3"><li>Beach resort</li><li>North and South Goa tour</li><li>Water sports</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹12,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Goa Weekend Getaway" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Paris trip">
+          <div class="card-body"><h5>Paris City Break</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 5 days / 4 nights</p>
+            <ul class="small text-muted ps-3"><li>Seine river cruise</li><li>Louvre skip-the-line</li><li>Central hotel</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹95,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Paris City Break" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Japan trip">
+          <div class="card-body"><h5>Japan Discovery</h5>
+            <p class="text-muted mb-2"><i class="bi bi-clock"></i> 7 days / 6 nights</p>
+            <ul class="small text-muted ps-3"><li>Tokyo and Kyoto</li><li>Bullet train pass</li><li>Food walking tour</li></ul>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">₹85,000</span><button class="btn btn-brand btn-sm book-btn" data-trip="Japan Discovery" data-bs-toggle="modal" data-bs-target="#bookModal">Book Now</button></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="modal fade" id="bookModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">Book: <span id="tripName"></span></h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+    <form id="bookForm" novalidate>
+      <div class="modal-body">
+        <div class="mb-3"><label class="form-label">Full name</label><input class="form-control" required><div class="invalid-feedback">Please enter your name.</div></div>
+        <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" required><div class="invalid-feedback">Enter a valid email.</div></div>
+        <div class="row">
+          <div class="col-6 mb-3"><label class="form-label">Travel date</label><input type="date" class="form-control" required><div class="invalid-feedback">Pick a date.</div></div>
+          <div class="col-6 mb-3"><label class="form-label">Travellers</label><input type="number" min="1" value="2" class="form-control" required></div>
+        </div>
+        <div class="alert alert-success d-none" id="bookOk">Booking request sent. We will contact you shortly!</div>
+      </div>
+      <div class="modal-footer"><button type="submit" class="btn btn-brand">Confirm Booking</button></div>
+    </form>
+  </div></div>
+</div>
+
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5"><h5 class="text-white"><i class="bi bi-compass"></i> Wanderly</h5><p>Explore destinations and trips with confidence.</p></div>
+      <div class="col-md-3"><h6 class="text-white">Quick Links</h6><ul class="list-unstyled"><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="trips.html">Trips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="col-md-4"><h6 class="text-white">Contact</h6><p class="mb-1"><i class="bi bi-envelope"></i> hello@wanderly.example</p><p><i class="bi bi-telephone"></i> +91 98765 43210</p></div>
+    </div>
+    <hr class="border-secondary"><p class="text-center mb-0 small">&copy; 2026 Wanderly. Student project.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

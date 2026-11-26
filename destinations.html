@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Wanderly</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-compass"></i> Wander<span>ly</span></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="trips.html">Trips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-brand btn-sm px-3" href="trips.html">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <h1 class="fw-bold">Destinations</h1>
+    <p class="lead mb-0">Find the place that matches your travel mood.</p>
+  </div>
+</header>
+
+<section class="py-5">
+  <div class="container">
+    <div class="d-flex flex-wrap gap-2 mb-4" id="filters">
+      <button class="btn btn-outline-dark filter-btn active" data-filter="all">All</button>
+      <button class="btn btn-outline-dark filter-btn" data-filter="Beach">Beach</button>
+      <button class="btn btn-outline-dark filter-btn" data-filter="Mountain">Mountain</button>
+      <button class="btn btn-outline-dark filter-btn" data-filter="City">City</button>
+      <button class="btn btn-outline-dark filter-btn" data-filter="Culture">Culture</button>
+    </div>
+
+    <div class="row g-4" id="destGrid">
+      <div class="col-md-6 col-lg-4 dest-item" data-type="Beach" data-name="Bali Indonesia">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Bali">
+          <div class="card-body"><span class="badge badge-tag mb-2">Beach</span><h5>Bali, Indonesia</h5><p class="text-muted">Temples, rice terraces and golden beaches.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹45,000</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Bali, Indonesia" data-info="Best time: April to October. Highlights: Ubud, Uluwatu Temple, Nusa Penida. Great for friends, families and group trips.">Details</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 dest-item" data-type="Culture" data-name="Agra India">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Agra">
+          <div class="card-body"><span class="badge badge-tag mb-2">Culture</span><h5>Agra, India</h5><p class="text-muted">Home of the Taj Mahal and Mughal heritage.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹8,500</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Agra, India" data-info="Best time: October to March. Highlights: Taj Mahal, Agra Fort, Fatehpur Sikri. Perfect for a weekend trip.">Details</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 dest-item" data-type="Mountain" data-name="Swiss Alps Switzerland">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Swiss Alps">
+          <div class="card-body"><span class="badge badge-tag mb-2">Mountain</span><h5>Swiss Alps, Switzerland</h5><p class="text-muted">Snowy peaks, scenic trains and alpine lakes.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹1,20,000</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Swiss Alps, Switzerland" data-info="Best time: June to September, or December for skiing. Highlights: Interlaken, Jungfraujoch, Lucerne.">Details</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 dest-item" data-type="City" data-name="Paris France">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Paris">
+          <div class="card-body"><span class="badge badge-tag mb-2">City</span><h5>Paris, France</h5><p class="text-muted">Art, cafes and the iconic Eiffel Tower.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹95,000</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Paris, France" data-info="Best time: April to June and September to October. Highlights: Eiffel Tower, Louvre, Montmartre.">Details</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 dest-item" data-type="City" data-name="Tokyo Japan">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Japan">
+          <div class="card-body"><span class="badge badge-tag mb-2">City</span><h5>Tokyo, Japan</h5><p class="text-muted">Neon streets, sushi and ancient shrines.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹85,000</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Tokyo, Japan" data-info="Best time: March to May for cherry blossoms. Highlights: Shibuya, Asakusa, Mount Fuji day trip.">Details</button></div></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 dest-item" data-type="Beach" data-name="Goa India">
+        <div class="card card-dest"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" class="card-img-top" alt="Goa">
+          <div class="card-body"><span class="badge badge-tag mb-2">Beach</span><h5>Goa, India</h5><p class="text-muted">Sun, sand, seafood and nightlife.</p>
+            <div class="d-flex justify-content-between align-items-center"><span class="price">from ₹12,000</span><button class="btn btn-sm btn-brand" data-bs-toggle="modal" data-bs-target="#destModal" data-title="Goa, India" data-info="Best time: November to February. Highlights: Baga Beach, Old Goa churches, Dudhsagar Falls.">Details</button></div></div></div>
+      </div>
+    </div>
+    <p class="text-center text-muted d-none mt-4" id="noResults">No destinations match your search.</p>
+  </div>
+</section>
+
+<div class="modal fade" id="destModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="modalTitle"></h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body" id="modalInfo"></div>
+    <div class="modal-footer"><a href="trips.html" class="btn btn-brand">See Trips</a><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5"><h5 class="text-white"><i class="bi bi-compass"></i> Wanderly</h5><p>Explore destinations and trips with confidence.</p></div>
+      <div class="col-md-3"><h6 class="text-white">Quick Links</h6><ul class="list-unstyled"><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="trips.html">Trips</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="col-md-4"><h6 class="text-white">Contact</h6><p class="mb-1"><i class="bi bi-envelope"></i> hello@wanderly.example</p><p><i class="bi bi-telephone"></i> +91 98765 43210</p></div>
+    </div>
+    <hr class="border-secondary"><p class="text-center mb-0 small">&copy; 2026 Wanderly. Student project.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
